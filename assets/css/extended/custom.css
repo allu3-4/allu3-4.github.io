@@ -1,0 +1,17 @@
+/* TEMP: prove CSS is loaded */
+.entry-title a { color: red !important; }
+
+/* Make list-page cover thumbnails smaller */
+.entry-cover img {
+  width: 220px !important;   /* pick a size you like */
+  height: auto !important;
+  border-radius: 8px;
+}
+
+/* Keep the cover block itself from stretching */
+.post-entry .entry-cover {
+  max-width: 900px !important;
+  overflow: hidden;
+}
+
+

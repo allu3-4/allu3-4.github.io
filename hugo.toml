@@ -1,0 +1,49 @@
+baseURL = "https://alex.github.io/"
+languageCode = "en"
+title = "My Notes"
+theme = "PaperMod"
+enableRobotsTXT = true
+
+[pagination]
+  pagerSize = 10
+
+
+[params]
+  description = "Notes & thoughts"
+  defaultTheme = "auto"
+  ShowReadingTime = true
+  ShowPostNavLinks = true
+  ShowBreadCrumbs = true
+  customCSS = ["css/extended/custom.css"]
+[params.profileMode]
+  enabled = true
+  title = "alex"
+  subtitle = "movies"
+  imageUrl = "/images/profile.jpg"
+  imageTitle = "profile image"
+  imageWidth = 600       # larger width so it displays bigger
+  imageHeight = 300  
+
+  [[params.profileMode.buttons]]
+    name = "Posts"
+    url = "/posts/"
+
+  [[params.profileMode.buttons]]
+    name = "About"
+    url = "/about/"
+
+# top nav
+[[menu.main]]
+  name = "Home"
+  url  = "/"
+  weight = 1
+
+[[menu.main]]
+  name = "Posts"
+  url  = "/posts/"
+  weight = 2
+
+[[menu.main]]
+  name = "About"
+  url  = "/about/"
+  weight = 3
